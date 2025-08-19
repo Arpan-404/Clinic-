@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physio - The Therapeutic Moves</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img id="clinic-logo" src="logo.png" alt="Physio - The Therapeutic Moves">
+        </div>
+        <div class="contact-info">
+            <div class="phone">📞 +91 9641568109</div>
+            <div class="email">✉️ Dr.ArpanDas.PT@gmail.com</div>
+        </div>
+        <button class="menu-btn" onclick="toggleMenu()">⋮</button>
+        <nav id="nav-menu" class="nav-menu">
+            <ul>
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('team')">Doctors & Team</a></li>
+                <li><a href="#" onclick="showPage('products')">Products</a></li>
+                <li><a href="#" onclick="bookAppointment()">Book Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home-page" class="page active">
+            <div class="hero-section">
+                <img id="hero-image" src="hero-image.jpg" alt="Clinic Hero Image">
+                <div class="hero-content">
+                    <h1>Physio - The Therapeutic Moves</h1>
+                    <p>"We add life in your days."</p>
+                    <div class="hero-buttons">
+                        <button class="cta-btn whatsapp-btn" onclick="contactWhatsApp()">Chat on WhatsApp</button>
+                        <button class="cta-btn" onclick="showPage('team')">Meet Our Team</button>
+                    </div>
+                </div>
+            </div>
+            <div class="about-section">
+                <h2>About Our Clinic</h2>
+                <p>Welcome to Physio - The Therapeutic Moves, where we provide comprehensive physiotherapy services and quality medical products to help you live your best life.</p>
+            </div>
+        </section>
+
+        <!-- Team Page -->
+        <section id="team-page" class="page">
+            <div class="container">
+                <h2>Our Doctors & Team</h2>
+                <div id="team-grid" class="team-grid"></div>
+            </div>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products-page" class="page">
+            <div class="container">
+                <h2>Our Products</h2>
+                <div id="products-grid" class="products-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Physio - The Therapeutic Moves. All rights reserved.</p>
+            <p>Contact: +91 9641568109 | Dr.ArpanDas.PT@gmail.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
